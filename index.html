@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction aux bases du CSS pour l’expérience utilisateur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Style global */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        nav {
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            margin: 0.5rem 1rem;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #4a90e2;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #2c6bb2;
+        }
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4a90e2;
+            margin-top: 0;
+        }
+        h3 {
+            color: #2c6bb2;
+            margin-top: 1rem;
+        }
+        p, li {
+            margin-bottom: 1rem;
+        }
+        ul li {
+            margin-left: 1.5rem;
+        }
+        .highlight {
+            background: #fffae6;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #4a90e2;
+            color: white;
+            margin-top: 2rem;
+        }
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CSS UNE EXPERIENCE UTILISATEUR UNIQUE</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#proprietes">Propriétés CSS</a></li>
+            <li><a href="#perception">Perception utilisateur</a></li>
+            <li><a href="#principes">Principes de base</a></li>
+            <li><a href="#design-reactif">Design réactif</a></li>
+            <li><a href="#techniques">Techniques CSS</a></li>
+            <li><a href="#animations">Animations</a></li>
+            <li><a href="#lisibilite">Lisibilité</a></li>
+            <li><a href="#applications">Applications pratiques</a></li>
+            <li><a href="#ressources">Ressources</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+    </nav>
+
+    <section id="proprietes">
+        <h2>Propriétés clés du CSS pour l’UX</h2>
+        <p>Pour maximiser l’expérience utilisateur, certaines propriétés CSS se distinguent :</p>
+        <ul>
+            <li>Marges, alignements, et couleurs jouent un rôle crucial.</li>
+            <li>Couleurs harmonieuses améliorent l’esthétique et guident l’œil.</li>
+            <li>Marges et espacements → compréhension intuitive de la hiérarchie.</li>
+            <li>Typographie adaptée → lecture fluide.</li>
+            <li>Mise en page réactive → expérience cohérente sur différents appareils.</li>
+        </ul>
+        <p><em>A lire en complément : Améliorer l’accessibilité de votre site avec HTML</em></p>
+    </section>
+
+    <section id="perception">
+        <h2>Influence sur la perception utilisateur</h2>
+        <p>Le CSS influence profondément la perception que les utilisateurs ont d’un site web :</p>
+        <ul>
+            <li>Design cohérent et attrayant → inspire confiance.</li>
+            <li>Mauvais choix stylistiques → détourne l’attention et nuit à l’image.</li>
+            <li>Adapter le CSS aux attentes et habitudes des utilisateurs est essentiel.</li>
+        </ul>
+    </section>
+
+    <section id="principes">
+        <h2>Principes de base du CSS pour améliorer l’expérience utilisateur</h2>
+        <p>L’expérience utilisateur repose sur le bon usage du CSS :</p>
+        <ul>
+            <li>Créer des sites à la fois esthétiques et fonctionnels.</li>
+            <li>Principes de design clairs → meilleure interaction utilisateur.</li>
+        </ul>
+        <p><em>A lire aussi : Génération de sous-titres pour vidéos : simplifiez votre transcription</em></p>
+    </section>
+
+    <section id="design-reactif">
+        <h2>Importance du design réactif</h2>
+        <ul>
+            <li>CSS permet de rendre un site adaptable à toutes les tailles d’écran.</li>
+            <li>Navigation fluide sur mobile et bureau.</li>
+            <li>Interface uniforme → meilleure UX.</li>
+        </ul>
+        <h3>Utilisation des unités relatives pour la typographie</h3>
+        <p>Utiliser <span class="highlight">em</span> ou <span class="highlight">rem</span> pour que le texte s’adapte à l’écran et aux préférences utilisateur.</p>
+        <h3>Hiérarchie visuelle grâce aux couleurs et aux espaces</h3>
+        <p>Couleurs et espacements guident le regard et facilitent la compréhension du contenu.</p>
+    </section>
+
+    <section id="techniques">
+        <h2>Techniques CSS pour améliorer l’UX</h2>
+        <ul>
+            <li>Transitions et animations CSS pour une navigation agréable.</li>
+            <li>Lisibilité et contraste de couleur pour tous les utilisateurs.</li>
+            <li>Espacement et mise en page intelligents → navigation intuitive.</li>
+            <li>Organisation cohérente du contenu en sections distinctes.</li>
+        </ul>
+    </section>
+
+    <section id="animations">
+        <h2>Techniques d’animation pour dynamiser l’interaction utilisateur</h2>
+        <ul>
+            <li>Animations CSS → expériences visuelles engageantes.</li>
+            <li>Fluidité essentielle, animations accessibles à tous.</li>
+            <li>Exemples : transitions douces pour menus, intro progressives pour pop-ups.</li>
+        </ul>
+    </section>
+
+    <section id="lisibilite">
+        <h2>Amélioration de la lisibilité avec le CSS</h2>
+        <ul>
+            <li>Polices lisibles et claires (ex. Arial, Helvetica).</li>
+            <li>Espacement et alignement → lecture agréable.</li>
+            <li>Contraste des couleurs → accessibilité optimale.</li>
+            <li>Interlignage ≥ 1.5 pour confort de lecture.</li>
+        </ul>
+    </section>
+
+    <section id="applications">
+        <h2>Applications pratiques de CSS dans l’optimisation de l’UX</h2>
+        <p>CSS améliore l’UX pour attirer et fidéliser les utilisateurs :</p>
+        <ul>
+            <li>Site e-commerce : navigation intuitive et réactive.</li>
+            <li>Blog : contraste et taille des polices pour accessibilité.</li>
+            <li>Médias queries → expérience adaptée à tous les écrans.</li>
+        </ul>
+        <h3>Création d’une hiérarchie visuelle efficace</h3>
+        <ul>
+            <li>Styles de titre → meilleure lisibilité.</li>
+            <li>Effets de survol → interactivité subtile.</li>
+            <li>Mise en page CSS → espace harmonieux et transitions douces.</li>
+        </ul>
+    </section>
+
+    <section id="ressources">
+        <h2>Ressources et outils CSS pour concepteurs</h2>
+        <ul>
+            <li>Outils : CodePen, Canva, Sass</li>
+            <li>Sites : MDN Web Docs, CSS-Tricks, YouTube (The Net Ninja)</li>
+            <li>Communautés : Stack Overflow, Reddit (groupes CSS)</li>
+        </ul>
+        <h3>Outils et ressources pour optimiser le CSS pour l’UX</h3>
+        <ul>
+            <li>Frameworks : Bootstrap, Foundation → design cohérent et responsive.</li>
+            <li>Préprocesseurs : Sass, LESS → gestion efficace des styles.</li>
+            <li>Accessibilité : Wave, Axe → détectent barrières et améliorent UX.</li>
+        </ul>
+    </section>
+
+    <section id="conclusion">
+        <h2>Conclusion sur l’importance du CSS pour l’UX</h2>
+        <ul>
+            <li>CSS → navigation fluide et esthétique attrayante.</li>
+            <li>Animations et grilles CSS → interfaces dynamiques et robustes.</li>
+            <li>Encourager expérimentation → découvrir nouvelles approches UX.</li>
+            <li>Objectif : internet accessible, inclusif et captivant.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 CSS & UX Présentation</p>
+    </footer>
+</body>
+</html>
